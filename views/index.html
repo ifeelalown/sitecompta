@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Altitude Conseil | Cabinet d'Expertise Comptable & Patrimoniale</title>
+  <meta name="description" content="Cabinet d'expertise comptable haut de gamme. Comptabilité, fiscalité, audit, gestion patrimoniale et accompagnement stratégique des dirigeants.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://altitude-conseil.fr/">
+
+  <!-- GEO -->
+  <meta name="geo.region" content="FR">
+  <meta name="geo.placename" content="France">
+
+  <!-- OG -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Altitude Conseil | Cabinet d'Expertise Comptable de Prestige">
+  <meta property="og:description" content="Hissez vos ambitions. Nous les chiffrons.">
+  <meta property="og:locale" content="fr_FR">
+
+  <!-- Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AccountingService",
+    "name": "Altitude Conseil",
+    "description": "Cabinet d'expertise comptable, audit et gestion patrimoniale",
+    "priceRange": "€€€",
+    "hasCredential": "Ordre des Experts-Comptables"
+  }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <!-- PAGE LOADER -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">AC</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- SCROLL PROGRESS -->
+  <div id="scrollProgress"></div>
+
+  <!-- HEADER -->
+  <header id="header">
+    <div class="header-inner">
+      <a href="#hero" class="logo">
+        <div class="logo-icon">AC</div>
+        <div class="logo-text-wrap">
+          <span class="logo-name">Altitude Conseil</span>
+          <span class="logo-sub">Expertise Comptable</span>
+        </div>
+      </a>
+      <nav id="nav">
+        <a href="#services">Services</a>
+        <a href="#approche">Notre approche</a>
+        <a href="#temoignages">Références</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn-header">Prendre RDV</a>
+      <button class="burger" id="burger" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="mobileClose">✕</button>
+    <div class="mobile-links">
+      <a href="#services" class="mobile-link">Services</a>
+      <a href="#approche" class="mobile-link">Notre approche</a>
+      <a href="#temoignages" class="mobile-link">Références</a>
+      <a href="#faq" class="mobile-link">FAQ</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+    <a href="#contact" class="btn-primary mobile-cta">Prendre rendez-vous</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <canvas id="heroCanvas"></canvas>
+
+    <!-- Deco visuelle droite -->
+    <div class="hero-deco" aria-hidden="true">
+      <div class="deco-ring deco-ring-1"></div>
+      <div class="deco-ring deco-ring-2"></div>
+      <div class="deco-ring deco-ring-3"></div>
+      <div class="deco-ring deco-ring-4"></div>
+      <div class="deco-center">
+        <span class="deco-initials">AC</span>
+        <span class="deco-label">Depuis 2004</span>
+      </div>
+      <div class="deco-orbit deco-orbit-1"><div class="orbit-dot"></div></div>
+      <div class="deco-orbit deco-orbit-2"><div class="orbit-dot"></div></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Cabinet membre de l'Ordre des Experts-Comptables
+      </div>
+      <h1 class="hero-title">
+        Hissez vos ambitions.<br>
+        <em>Nous les chiffrons.</em>
+      </h1>
+      <p class="hero-sub">
+        Expertise comptable, optimisation fiscale, audit et gestion patrimoniale.
+        Un cabinet au service des dirigeants qui voient loin.
+      </p>
+      <div class="hero-actions">
+        <div class="cta-wrap">
+          <a href="#contact" class="btn-primary btn-glow">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Prendre rendez-vous
+          </a>
+          <p class="cta-micro">Sans engagement · Premier entretien offert · Réponse sous 24h</p>
+        </div>
+        <a href="tel:+33100000000" class="btn-call">
+          <div class="btn-call-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          </div>
+          <div>
+            <span class="btn-call-label">Appel direct</span>
+            <span class="btn-call-num">01 00 00 00 00</span>
+          </div>
+        </a>
+      </div>
+      <div class="hero-trust">
+        <div class="trust-item">
+          <strong>+20 ans</strong>
+          <span>d'expérience</span>
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-item">
+          <strong>500+</strong>
+          <span>clients accompagnés</span>
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-item">
+          <strong>98%</strong>
+          <span>taux de satisfaction</span>
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-item">
+          <span class="trust-live"><span class="live-dot"></span>Disponible</span>
+          <span>cette semaine</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-cue">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    </div>
+  </section>
+
+  <!-- SERVICES RIBBON -->
+  <div class="services-ribbon">
+    <div class="ribbon-inner">
+      <span>Expertise Comptable</span>
+      <span class="ribbon-dot">✦</span>
+      <span>Audit & Commissariat</span>
+      <span class="ribbon-dot">✦</span>
+      <span>Fiscalité & Juridique</span>
+      <span class="ribbon-dot">✦</span>
+      <span>Gestion Patrimoniale</span>
+      <span class="ribbon-dot">✦</span>
+      <span>Social & Paie</span>
+      <span class="ribbon-dot">✦</span>
+      <span>Accompagnement Bancaire</span>
+      <span class="ribbon-dot">✦</span>
+      <span>Transmission d'Entreprise</span>
+      <span class="ribbon-dot">✦</span>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Ce que nous faisons</p>
+        <h2 class="section-title">Une expertise globale,<br>pilotée sous un seul toit</h2>
+        <p class="section-desc">Nous couvrons l'ensemble de vos besoins financiers, fiscaux et stratégiques pour que vous puissiez vous concentrer sur l'essentiel : votre activité.</p>
+      </div>
+      <div class="services-grid">
+        <article class="service-card" data-delay="0">
+          <div class="service-num">01</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          </div>
+          <h3>Expertise Comptable</h3>
+          <p>Tenue, révision des comptes, bilans annuels et reporting financier clair. La vérité de votre chiffre, en temps réel.</p>
+          <div class="service-arrow">→</div>
+        </article>
+        <article class="service-card" data-delay="1">
+          <div class="service-num">02</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6m-3-3h6"/></svg>
+          </div>
+          <h3>Audit & Commissariat</h3>
+          <p>Certification des comptes, contrôle interne et missions légales. Rigueur, indépendance et transparence absolue.</p>
+          <div class="service-arrow">→</div>
+        </article>
+        <article class="service-card" data-delay="2">
+          <div class="service-num">03</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+          </div>
+          <h3>Fiscalité & Optimisation</h3>
+          <p>Stratégie fiscale personnalisée, déclarations, contentieux. Réduire la pression fiscale légalement, c'est notre métier.</p>
+          <div class="service-arrow">→</div>
+        </article>
+        <article class="service-card" data-delay="3">
+          <div class="service-num">04</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M20 7H4a2 2 0 00-2 2v6a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+          </div>
+          <h3>Gestion Patrimoniale</h3>
+          <p>Ingénierie patrimoniale, transmission d'entreprise, stratégie de cession. Protéger et faire fructifier ce que vous avez bâti.</p>
+          <div class="service-arrow">→</div>
+        </article>
+        <article class="service-card" data-delay="4">
+          <div class="service-num">05</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <h3>Social & Ressources Humaines</h3>
+          <p>Paie, contrats de travail, DSN, gestion sociale. Vos obligations RH en toute conformité et sérénité.</p>
+          <div class="service-arrow">→</div>
+        </article>
+        <article class="service-card" data-delay="5">
+          <div class="service-num">06</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <h3>Conseil Stratégique</h3>
+          <p>Accompagnement bancaire, création d'entreprise, développement. Nous sommes le copilote de votre trajectoire de croissance.</p>
+          <div class="service-arrow">→</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section id="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat reveal">
+          <div class="stat-value"><span class="counter" data-target="500">0</span>+</div>
+          <div class="stat-label">Clients accompagnés</div>
+          <div class="stat-bar"></div>
+        </div>
+        <div class="stat reveal">
+          <div class="stat-value"><span class="counter" data-target="20">0</span> ans</div>
+          <div class="stat-label">D'expertise reconnue</div>
+          <div class="stat-bar"></div>
+        </div>
+        <div class="stat reveal">
+          <div class="stat-value"><span class="counter" data-target="98">0</span>%</div>
+          <div class="stat-label">Taux de satisfaction client</div>
+          <div class="stat-bar"></div>
+        </div>
+        <div class="stat reveal">
+          <div class="stat-value"><span class="counter" data-target="12">0</span>h</div>
+          <div class="stat-label">Délai de réponse moyen</div>
+          <div class="stat-bar"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPROCHE / PROCESS -->
+  <section id="approche">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Notre méthode</p>
+        <h2 class="section-title">Un accompagnement<br>en 3 étapes claires</h2>
+      </div>
+      <div class="process-grid">
+        <div class="process-step reveal">
+          <div class="process-num">01</div>
+          <div class="process-line"></div>
+          <div class="process-content">
+            <h3>Diagnostic</h3>
+            <p>Nous prenons le temps de comprendre votre situation, vos enjeux et vos objectifs. Premier entretien offert, sans engagement.</p>
+          </div>
+        </div>
+        <div class="process-step reveal">
+          <div class="process-num">02</div>
+          <div class="process-line"></div>
+          <div class="process-content">
+            <h3>Stratégie sur mesure</h3>
+            <p>Nos experts élaborent une feuille de route personnalisée, adaptée à votre secteur et à votre ambition de croissance.</p>
+          </div>
+        </div>
+        <div class="process-step reveal">
+          <div class="process-num">03</div>
+          <div class="process-line last"></div>
+          <div class="process-content">
+            <h3>Suivi continu</h3>
+            <p>Votre interlocuteur dédié reste disponible tout au long de l'année. Nous anticipons, vous décidez.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTEURS -->
+  <section id="secteurs">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Secteurs d'activité</p>
+        <h2 class="section-title">Nous connaissons<br>votre secteur</h2>
+      </div>
+      <div class="secteurs-grid">
+        <div class="secteur-item reveal"><span>Immobilier & SCI</span></div>
+        <div class="secteur-item reveal"><span>Professions libérales</span></div>
+        <div class="secteur-item reveal"><span>Hôtellerie & Restauration</span></div>
+        <div class="secteur-item reveal"><span>Commerce & Distribution</span></div>
+        <div class="secteur-item reveal"><span>BTP & Artisanat</span></div>
+        <div class="secteur-item reveal"><span>Agriculture & Viticulture</span></div>
+        <div class="secteur-item reveal"><span>Startups & Innovation</span></div>
+        <div class="secteur-item reveal"><span>Associations & ESS</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TÉMOIGNAGES -->
+  <section id="temoignages">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Ils nous font confiance</p>
+        <h2 class="section-title">Ce que disent<br>nos clients</h2>
+      </div>
+      <div class="temoignages-slider">
+        <div class="temoignages-track" id="temoignagesTrack">
+          <article class="temoignage-card">
+            <div class="temoignage-stars">★★★★★</div>
+            <blockquote>"Depuis que j'ai confié ma comptabilité à Altitude Conseil, j'ai enfin une vision claire de mes finances. L'équipe est réactive, disponible et les conseils fiscaux m'ont permis d'économiser significativement."</blockquote>
+            <footer>
+              <div class="temoignage-avatar">SM</div>
+              <div>
+                <strong>Sophie M.</strong>
+                <span>Dirigeante, société de conseil IT</span>
+              </div>
+            </footer>
+          </article>
+          <article class="temoignage-card">
+            <div class="temoignage-stars">★★★★★</div>
+            <blockquote>"La transmission de mon entreprise familiale était un dossier complexe. Altitude Conseil a géré l'ensemble avec une expertise et une discrétion remarquables. Je recommande sans réserve."</blockquote>
+            <footer>
+              <div class="temoignage-avatar">PL</div>
+              <div>
+                <strong>Pierre L.</strong>
+                <span>Cédant, industrie agroalimentaire</span>
+              </div>
+            </footer>
+          </article>
+          <article class="temoignage-card">
+            <div class="temoignage-stars">★★★★★</div>
+            <blockquote>"Un cabinet qui parle vraiment le langage des entrepreneurs. Pas de jargon incompréhensible, des réponses claires et une vraie stratégie de croissance. Un partenaire de confiance."</blockquote>
+            <footer>
+              <div class="temoignage-avatar">CR</div>
+              <div>
+                <strong>Claire R.</strong>
+                <span>Fondatrice, réseau de franchises</span>
+              </div>
+            </footer>
+          </article>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn" id="sliderPrev" aria-label="Précédent">←</button>
+          <div class="slider-dots" id="sliderDots">
+            <button class="dot active" data-index="0"></button>
+            <button class="dot" data-index="1"></button>
+            <button class="dot" data-index="2"></button>
+          </div>
+          <button class="slider-btn" id="sliderNext" aria-label="Suivant">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="faq-layout">
+        <div class="faq-left">
+          <p class="section-eyebrow">Questions fréquentes</p>
+          <h2 class="section-title">Tout ce que vous<br>voulez savoir</h2>
+          <p>Vous ne trouvez pas votre réponse ? Notre équipe est disponible pour répondre à toutes vos questions.</p>
+          <a href="#contact" class="btn-primary" style="margin-top:2rem;display:inline-block;">Nous contacter</a>
+        </div>
+        <div class="faq-right">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Pourquoi ai-je besoin d'un expert-comptable ?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Au-delà des obligations légales, un expert-comptable est votre allié stratégique : optimisation fiscale, aide à la décision, sécurisation juridique, et gain de temps précieux pour vous concentrer sur votre cœur de métier.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Quels sont vos tarifs ?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Nos honoraires sont définis sur mesure selon la taille et la complexité de votre dossier. Nous proposons un premier entretien gratuit pour établir un devis transparent et sans surprise, adapté à votre budget.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Comment se déroule la première rencontre ?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Le premier entretien (30 à 45 min) est offert et sans engagement. Nous faisons connaissance, analysons votre situation et vous proposons une feuille de route adaptée. Vous repartez avec des pistes concrètes.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Travaillez-vous avec les startups et jeunes entreprises ?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Absolument. Nous accompagnons les créateurs dès le premier jour : choix de structure juridique, business plan, levée de fonds, jusqu'à la première clôture et au-delà. Nous grandissons avec vous.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Proposez-vous un espace client en ligne ?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Oui. Nos clients bénéficient d'un portail sécurisé pour déposer leurs documents, consulter leurs bilans, suivre leurs échéances fiscales et communiquer directement avec leur interlocuteur dédié.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section id="cta-band">
+    <div class="cta-band-bg" aria-hidden="true">
+      <div class="cta-band-glow"></div>
+      <div class="cta-band-line cta-band-line-1"></div>
+      <div class="cta-band-line cta-band-line-2"></div>
+    </div>
+    <div class="container">
+      <div class="cta-band-inner">
+        <div class="cta-band-left">
+          <div class="cta-band-urgency">
+            <span class="urgency-dot"></span>
+            Prochain créneau disponible : <strong>cette semaine</strong>
+          </div>
+          <h2>Prêt à franchir un cap ?</h2>
+          <p>Prenons 30 minutes ensemble pour évaluer votre situation et identifier les leviers qui feront la différence pour votre entreprise.</p>
+          <div class="cta-band-proof">
+            <div class="proof-item">✦ Premier entretien offert</div>
+            <div class="proof-item">✦ Sans engagement</div>
+            <div class="proof-item">✦ Réponse sous 24h</div>
+          </div>
+        </div>
+        <div class="cta-band-right">
+          <div class="cta-card">
+            <p class="cta-card-label">Réservez votre créneau</p>
+            <a href="#contact" class="btn-primary btn-glow btn-xl">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              Réserver mon entretien gratuit
+            </a>
+            <div class="cta-card-divider"><span>ou</span></div>
+            <a href="tel:+33100000000" class="cta-card-phone">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              01 00 00 00 00
+            </a>
+            <p class="cta-card-hours">Lun–Ven · 8h30–18h00</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-layout">
+        <div class="contact-left">
+          <p class="section-eyebrow">Nous contacter</p>
+          <h2 class="section-title">Parlons de<br>votre projet</h2>
+          <p>Premier entretien offert et sans engagement. Notre équipe revient vers vous sous 24h.</p>
+          <div class="contact-details">
+            <div class="contact-detail">
+              <div class="contact-detail-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              </div>
+              <div>
+                <strong>Téléphone</strong>
+                <a href="tel:+33100000000">01 00 00 00 00</a>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:contact@altitude-conseil.fr">contact@altitude-conseil.fr</a>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>
+              </div>
+              <div>
+                <strong>Disponibilités</strong>
+                <span>Lundi – Vendredi, 8h30 – 18h</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-right">
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nom">Nom complet *</label>
+                <input type="text" id="nom" name="nom" placeholder="Jean Dupont" required>
+              </div>
+              <div class="form-group">
+                <label for="societe">Société</label>
+                <input type="text" id="societe" name="societe" placeholder="Votre entreprise">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" placeholder="jean@exemple.fr" required>
+              </div>
+              <div class="form-group">
+                <label for="telephone">Téléphone</label>
+                <input type="tel" id="telephone" name="telephone" placeholder="06 00 00 00 00">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="besoin">Votre besoin principal</label>
+              <select id="besoin" name="besoin">
+                <option value="">Sélectionnez votre besoin</option>
+                <option>Expertise Comptable</option>
+                <option>Audit & Commissariat</option>
+                <option>Optimisation Fiscale</option>
+                <option>Gestion Patrimoniale</option>
+                <option>Transmission / Cession</option>
+                <option>Création d'entreprise</option>
+                <option>Social & RH</option>
+                <option>Autre</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Votre message *</label>
+              <textarea id="message" name="message" rows="5" placeholder="Décrivez votre situation et vos besoins..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-full" id="submitBtn">
+              <span class="btn-text">Envoyer ma demande</span>
+              <span class="btn-loader" hidden>Envoi...</span>
+            </button>
+            <p class="form-legal">En soumettant ce formulaire, vous acceptez d'être contacté par notre équipe dans le cadre de votre demande. Aucun démarchage commercial.</p>
+            <div id="formSuccess" class="form-success" hidden>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20"><polyline points="20,6 9,17 4,12"/></svg>
+              Message envoyé. Nous reviendrons vers vous sous 24h.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="logo footer-logo">
+            <div class="logo-icon">AC</div>
+            <div class="logo-text-wrap">
+              <span class="logo-name">Altitude Conseil</span>
+              <span class="logo-sub">Expertise Comptable</span>
+            </div>
+          </a>
+          <p>Un accompagnement sans demi-mesure. Cabinet indépendant, membre de l'Ordre des Experts-Comptables.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Facebook">f</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Missions</h4>
+          <a href="#services">Expertise Comptable</a>
+          <a href="#services">Audit & Commissariat</a>
+          <a href="#services">Fiscalité</a>
+          <a href="#services">Gestion Patrimoniale</a>
+          <a href="#services">Social & RH</a>
+        </div>
+        <div class="footer-col">
+          <h4>Cabinet</h4>
+          <a href="#approche">Notre approche</a>
+          <a href="#secteurs">Secteurs</a>
+          <a href="#temoignages">Références</a>
+          <a href="#contact">Recrutement</a>
+          <a href="#contact">Espace clients</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="tel:+33100000000">01 00 00 00 00</a>
+          <a href="mailto:contact@altitude-conseil.fr">contact@altitude-conseil.fr</a>
+          <a href="#contact">Prendre rendez-vous</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Altitude Conseil. Tous droits réservés. — <em>Ceci est un site de démonstration.</em></p>
+        <div class="footer-legal">
+          <a href="#">Mentions légales</a>
+          <a href="#">Confidentialité</a>
+          <a href="#">Plan du site</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- STICKY CTA BAR -->
+  <div id="stickyBar" class="sticky-bar">
+    <div class="sticky-bar-inner">
+      <div class="sticky-bar-text">
+        <span class="sticky-bar-live"><span class="live-dot"></span>Disponible cette semaine</span>
+        <span class="sticky-bar-divider"></span>
+        <span>Premier entretien <strong>gratuit</strong> et sans engagement</span>
+      </div>
+      <div class="sticky-bar-actions">
+        <a href="tel:+33100000000" class="sticky-bar-phone">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          01 00 00 00 00
+        </a>
+        <a href="#contact" class="btn-primary sticky-bar-btn">Prendre RDV →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING CTA (mobile) -->
+  <a href="tel:+33100000000" class="floating-cta" id="floatingCta" aria-label="Appeler">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+  </a>
+
+  <!-- COOKIE BANNER -->
+  <div id="cookieBanner" class="cookie-banner">
+    <p>Nous utilisons des cookies pour améliorer votre expérience. <a href="#">En savoir plus</a></p>
+    <div class="cookie-actions">
+      <button id="cookieAccept" class="btn-primary">Accepter</button>
+      <button id="cookieDecline" class="cookie-decline">Refuser</button>
+    </div>
+  </div>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
